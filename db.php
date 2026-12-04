@@ -1,11 +1,11 @@
 
 <?php
 
-$host = getenv("crossover.proxy.rlwy.net");
-$user = getenv("root");
-$password = getenv("xDgvXIUkfjPSvjLFvPqfuTNTvDnSFGfB");
-$database = getenv("railway");
-$port = (int) getenv("13253");
+$host = getenv("DB_HOST");
+$user = getenv("DB_USER");
+$password = getenv("DB_PASSWORD");
+$database = getenv("DB_NAME");
+$port = (int) getenv("DB_PORT");
 
 $conn = new mysqli($host, $user, $password, $database, $port);
 
