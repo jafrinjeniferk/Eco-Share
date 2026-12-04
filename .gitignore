@@ -1,0 +1,10 @@
+# Environment and secrets
+.env
+.env.*
+
+# Local backups
+eco_share_backup.sql/
+backup/
+
+# PHP temporary files
+*.log
